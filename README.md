@@ -41,14 +41,6 @@
   <img alt="Claude" src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white">
 </p>
 
-## Selected projects
-
-| Project | What it is |
-| --- | --- |
-| [cosmosdb-graph-builder](https://github.com/MostafaHassan/cosmosdb-graph-builder) | Graph builder for Cosmos DB. Model nodes and relationships, then export to JSON or Gremlin, or upload straight to Cosmos DB. |
-| [boappa-facility-to-google-calendar-schedule-automation](https://github.com/MostafaHassan/boappa-facility-to-google-calendar-schedule-automation) | Syncs facility bookings to Google Calendar, so reservations show up where people already look. |
-| [Robograde](https://github.com/MostafaHassan/Robograde) | Real time strategy game in C++, built by a large student team. |
-
 ## How I work
 
 - Small changes, reviewed and shipped often
