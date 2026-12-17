@@ -48,4 +48,4 @@
 - If I do it twice, I script it
 - Write things down so the next person does not have to ask
 
-<p align="center"><sub>Most of my work lives in private repositories. The green squares are real.</sub></p>
+<p align="center"><sub>Most of my work lives in private repositories.</sub></p>
